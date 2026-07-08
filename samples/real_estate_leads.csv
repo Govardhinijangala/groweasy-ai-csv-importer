@@ -1,0 +1,11 @@
+full_name,email_address,phone,country_code,company_name,city,state,country,source,status,notes,created_date
+Rajesh Kumar,rajesh.kumar@gmail.com,9876543210,91,Kumar Builders,Bangalore,Karnataka,India,meridian_tower,interested,"Looking for 3BHK, budget 80L",2024-01-15
+Priya Sharma,priya.sharma@yahoo.com,8765432109,91,Sharma Enterprises,Mumbai,Maharashtra,India,eden_park,follow_up,"Wants sea view flat",2024-01-18
+Amit Patel,amit.patel@hotmail.com,7654321098,91,Patel & Sons,Ahmedabad,Gujarat,India,sarjapur_plots,bad,"Not interested anymore",2024-02-01
+Sunita Reddy,sunita.reddy@outlook.com,9543210987,91,Reddy Corp,Hyderabad,Telangana,India,leads_on_demand,new,"Inquired about plots",2024-02-10
+Vikram Singh,,8432109876,91,Singh Properties,Delhi,Delhi,India,varah_swamy,contacted,"No email provided",2024-02-14
+Meena Nair,meena.nair@gmail.com,,91,Nair Group,Kochi,Kerala,India,meridian_tower,good_lead,"Phone unavailable",2024-02-20
+Arjun Desai,arjun.desai@gmail.com,9321098765,91,Desai Constructions,Pune,Maharashtra,India,eden_park,sale_done,"Bought 2BHK flat",2024-03-01
+Kavitha Rao,kavitha.rao@rediffmail.com,9210987654,91,,Chennai,Tamil Nadu,India,sarjapur_plots,follow_up,"Needs financing help",2024-03-05
+Rohit Jain,rohit.jain@gmail.com,9109876543,91,Jain Infra,Jaipur,Rajasthan,India,leads_on_demand,new,"First time buyer",2024-03-10
+Divya Menon,divya.menon@gmail.com,9087654321,91,Menon Realty,Trivandrum,Kerala,India,varah_swamy,interested,"Luxury apartment seeker",2024-03-15

@@ -1,0 +1,11 @@
+person,emails,phones,company name,town,region,lead_status,how_did_they_find_us,when,extra_notes
+"Suresh Babu","suresh@gmail.com, suresh.babu@work.com","9900112233, 9900112244",ABC Realty,Mysore,Karnataka,interested,sarjapur_plots,15-Jan-2024,"Dual email - use first one. Interested in plots near Sarjapur"
+"Lakshmi Iyer","lakshmi.iyer@email.com","","Iyer Associates","Coimbatore","Tamil Nadu","not interested","leads_on_demand","20-Jan-2024","No phone number available"
+"Bunty Sharma","","9811223344","","Gurugram","Haryana","hot lead","meridian_tower","25-Jan-2024","No email - only phone"
+"Geeta Pillai","geeta.pillai@gmail.com","9922334455, 9933445566, 9944556677","Pillai Group","Trivandrum","Kerala","sale done","eden_park","01-Feb-2024","Three phone numbers - use first"
+"Harish Nambiar","harish@nambiar.co","9955667788","Nambiar Developers","Calicut","Kerala","follow up required","varah_swamy","05-Feb-2024","Called twice no answer"
+"","info@company.com","9966778899","Unknown Company","Pune","Maharashtra","new","Other","10-Feb-2024","No name on record"
+"Mr. Deepak Verma","deepak.v@gmail.com","9977889900","Verma Construction","Noida","UP","good","leads_on_demand","15-Feb-2024","Title in name field - strip it"
+"Anjali & Mahesh Shah","anjali@shah.com","9988990011","Shah Real Estate","Surat","Gujarat","interested","meridian_tower","20-Feb-2024","Couple - joint inquiry"
+"Dr. Ravi Chandran","ravi.chandran@hospital.org","","Chandran Healthcare","Hyderabad","Telangana","bad lead","sarjapur_plots","25-Feb-2024","Commercial inquiry not residential"
+"Pooja Nair","pooja.nair@gmail.com","9900009999","Nair Infra","Thrissur","Kerala","converted","eden_park","01-Mar-2024","Already purchased - mark as sale done"

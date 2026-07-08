@@ -1,0 +1,11 @@
+Name,Contact Email,Mobile Number,Dial Code,Organization,Location,Province,Nation,Lead Source,Deal Stage,Remarks,Date Added,Possession
+John Smith,john.smith@company.com,+1-555-0101,1,Acme Corp,New York,NY,USA,leads_on_demand,GOOD_LEAD_FOLLOW_UP,"Very interested in commercial space",2024-01-05,Q3 2025
+Sarah Johnson,sarah.j@techfirm.io,+1-555-0202,1,TechFirm Inc,San Francisco,CA,USA,Other,DID_NOT_CONNECT,"Left voicemail twice",2024-01-08,
+Michael Chen,m.chen@globalco.com,+852-9876-5432,852,Global Co,Hong Kong,,Hong Kong,meridian_tower,SALE_DONE,"Signed contract for floor 12",2024-01-12,Q1 2025
+Emma Wilson,emma.w@wilsongroup.co.uk,+44-7700-900123,44,Wilson Group,London,,UK,eden_park,GOOD_LEAD_FOLLOW_UP,"Wants virtual tour first",2024-01-20,Q4 2025
+Carlos Rivera,carlos@rivera-realty.mx,+52-55-1234-5678,52,Rivera Realty,Mexico City,,Mexico,sarjapur_plots,BAD_LEAD,"Budget too low",2024-01-25,
+Yuki Tanaka,yuki.tanaka@nippon.jp,+81-3-1234-5678,81,Nippon Corp,Tokyo,,Japan,varah_swamy,DID_NOT_CONNECT,"Language barrier",2024-02-01,
+Fatima Al-Hassan,fatima@alhassan.ae,+971-50-123-4567,971,Al Hassan Holdings,Dubai,,UAE,meridian_tower,GOOD_LEAD_FOLLOW_UP,"High net worth individual",2024-02-05,Q2 2025
+James O'Brien,james.obrien@irishco.ie,+353-87-123-4567,353,Irish Co Ltd,Dublin,,Ireland,leads_on_demand,SALE_DONE,"Completed purchase",2024-02-10,
+Ananya Krishnan,ananya.k@startup.in,+91-9876-543-210,91,Startup Hub,Bangalore,Karnataka,India,eden_park,GOOD_LEAD_FOLLOW_UP,"Startup office space",2024-02-15,Q3 2025
+Robert Zhang,,+86-139-0000-1234,86,Zhang Investments,Shanghai,,China,Other,DID_NOT_CONNECT,"No email on file",2024-02-20,
